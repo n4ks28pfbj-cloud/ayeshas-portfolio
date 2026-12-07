@@ -1,0 +1,56 @@
+/* ============================================================
+   FONTS  (css/fonts.css)
+   Put your font files in the /fonts folder using EXACTLY these
+   names, or edit the file names below to match yours.
+
+     fonts/AmericanScribe.woff2   (or .otf / .ttf)
+     fonts/Seasons-Regular.woff2
+     fonts/Seasons-Bold.woff2
+
+   If a file is missing the browser quietly uses the fallback
+   (see --font-script / --font-title in styles.css), so the
+   site never breaks.
+   ============================================================ */
+
+@font-face {
+  font-family: "American Scribe";
+  src: local("American Scribe"), local("AmericanScribe"),
+       url("../fonts/AmericanScribe.woff2") format("woff2"),
+       url("../fonts/AmericanScribe.otf") format("opentype"),
+       url("../fonts/AmericanScribe.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Seasons";
+  src: local("Seasons"), local("Seasons Regular"),
+       url("../fonts/Seasons-Regular.woff2") format("woff2"),
+       url("../fonts/Seasons-Regular.otf") format("opentype"),
+       url("../fonts/Seasons-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Seasons";
+  src: local("Seasons Bold"), local("Seasons-Bold"),
+       url("../fonts/Seasons-Bold.woff2") format("woff2"),
+       url("../fonts/Seasons-Bold.otf") format("opentype"),
+       url("../fonts/Seasons-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Casey Bold (Project 2 specimen): put CaseyBold.woff2 / .otf in /fonts */
+@font-face {
+  font-family: "Casey Bold";
+  src: local("Casey Bold"), local("Casey-Bold"),
+       url("../fonts/CaseyBold.woff2") format("woff2"),
+       url("../fonts/CaseyBold.otf") format("opentype"),
+       url("../fonts/CaseyBold.ttf") format("truetype");
+  font-display: swap;
+}
