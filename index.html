@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ayesha Motiwala · Portfolio</title>
+  <meta name="description" content="Portfolio of Ayesha Motiwala, communication design student in Mumbai. Designer, writer, poet.">
+
+  <!-- Google Fonts: Inter (body) + two fonts used only inside Project 1's type specimen -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&family=Bebas+Neue&family=Courier+Prime&family=Modak&family=Pacifico&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Your own fonts (American Scribe, Seasons) are loaded in css/fonts.css from the /fonts folder -->
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="assets/avatar.png">
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="top">
+    <a class="nav__brand" href="#top" aria-label="Ayesha, back to top">
+      <img src="assets/avatar.png" alt="" width="48" height="48">
+      <span class="script">Ayesha</span>
+    </a>
+    <nav class="nav__tabs" aria-label="Main">
+      <a class="tab" href="#about">About</a>
+      <a class="tab" href="#contents">Work</a>
+      <a class="tab" href="#project-1">Projects</a>
+      <a class="tab" href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+  <!-- ============ 1. HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero__frame" aria-hidden="true"></div>
+    <div class="hero__inner">
+      <h1 class="visually-hidden">Ayesha Motiwala, portfolio</h1>
+      <img class="hero__title sway sway--slow" src="assets/hero-title.png" alt="Portfolio" width="1020" height="560">
+      <div class="hero__pills">
+        <a class="pill wobble" href="#about">Designer</a>
+        <a class="pill wobble" href="#contents">Writer</a>
+        <a class="pill wobble" href="#contents">Poet</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE (auto-scrolling band) ============ -->
+  <div class="marquee" aria-label="About me and Work">
+    <div class="marquee__track">
+      <div class="marquee__group"><a href="#about">About me</a><span aria-hidden="true">✿</span><a href="#contents">Work</a><span aria-hidden="true">✿</span><a href="#about">About me</a><span aria-hidden="true">✿</span><a href="#contents">Work</a><span aria-hidden="true">✿</span><a href="#about">About me</a><span aria-hidden="true">✿</span><a href="#contents">Work</a><span aria-hidden="true">✿</span><a href="#about">About me</a><span aria-hidden="true">✿</span><a href="#contents">Work</a><span aria-hidden="true">✿</span></div>
+      <div class="marquee__group" aria-hidden="true"><a href="#about">About me</a><span aria-hidden="true">✿</span><a href="#contents">Work</a><span aria-hidden="true">✿</span><a href="#about">About me</a><span aria-hidden="true">✿</span><a href="#contents">Work</a><span aria-hidden="true">✿</span><a href="#about">About me</a><span aria-hidden="true">✿</span><a href="#contents">Work</a><span aria-hidden="true">✿</span><a href="#about">About me</a><span aria-hidden="true">✿</span><a href="#contents">Work</a><span aria-hidden="true">✿</span></div>
+    </div>
+  </div>
+
+  <!-- ============ 2. ABOUT ============ -->
+  <section class="about gingham" id="about">
+    <div class="lace lace--top lace--pink" aria-hidden="true"></div>
+    <div class="about__grid">
+      <div class="about__art reveal">
+        <img class="sway" src="assets/about-tin.png" alt="A pink tin opened to show a travel licence, a pink camera, and a bead name tag spelling AYESHA" width="900" height="1114">
+      </div>
+      <div class="about__copy">
+        <h2 class="script script--lg reveal">About Me</h2>
+        <p class="reveal">I'm Ayesha, a communication design student in Mumbai, drawn to design thinking and anything that makes me curious.</p>
+        <p class="reveal">I design because I love understanding why people respond to things the way they do. I'm drawn to branding and UX/UI, and I'm at my best when I'm researching: studying how users will perceive a design, then making it look right for them. I'm detail-oriented, I can lead a team, and I explain ideas clearly, even to people outside design.</p>
+        <div class="about__skills reveal">
+          <h2 class="script script--md">Soft skills</h2>
+          <img class="wobble" src="assets/tools.png" alt="Figma, Illustrator, Photoshop, Framer and VS Code icons" width="674" height="179">
+        </div>
+      </div>
+    </div>
+    <div class="lace lace--bottom lace--pink" aria-hidden="true"></div>
+  </section>
+
+  <!-- ============ 3. CONTENTS ============ -->
+  <section class="contents" id="contents">
+    <div class="lace lace--top lace--maroon" aria-hidden="true"></div>
+    <h2 class="script script--lg contents__title reveal">Contents</h2>
+
+    <div class="board">
+      <div class="board__paper"></div>
+      <svg class="board__string" viewBox="0 0 2000 1124" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M-20,360 C120,420 -10,520 80,560 C200,620 320,520 330,440 C420,330 650,400 715,490 C800,560 900,380 1000,385 C1150,395 1230,520 1330,545 C1450,560 1550,330 1700,325 C1800,320 1850,400 1820,430 L2020,440"/>
+      </svg>
+
+      <a class="polaroid polaroid--1 sway" href="#project-1" aria-label="Project 1: Eyes Don't Lie">
+        <img src="assets/polaroid-2.png" alt="Eyes Don't Lie poster" loading="lazy">
+      </a>
+      <a class="polaroid polaroid--2 sway sway--late" href="#project-2" aria-label="Project 2: Matcha and Co">
+        <img src="assets/polaroid-4.png" alt="Matcha and Co logo" loading="lazy">
+      </a>
+      <a class="polaroid polaroid--3 sway" href="#project-3" aria-label="Project 3: Inside My Feelings Lab">
+        <img src="assets/polaroid-1.png" alt="Inside My Feelings Lab book cover" loading="lazy">
+      </a>
+      <a class="polaroid polaroid--4 sway sway--late" href="#project-4" aria-label="Project 4: Greatest Show on Type">
+        <img src="assets/polaroid-typography.png" alt="Greatest Show on Type card system" loading="lazy">
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ 4. PROJECT 1 ============ -->
+  <section class="project project--1" id="project-1">
+    <div class="project__wrap">
+
+      <!-- Cover -->
+      <header class="cover reveal">
+        <div class="cover__text">
+          <p class="eyebrow script">Project 1</p>
+          <h2 class="title">Visual Design</h2>
+          <p class="category">Collateral Art</p>
+          <h3 class="name">EYES DON'T LIE</h3>
+          <p class="brief">A theatre identity for a psychological thriller about misjudged appearances.</p>
+        </div>
+        <img class="cover__art sway" src="assets/p1-cylinder.png" alt="A cylinder of the three Eyes Don't Lie posters wrapped around it" width="900" height="614">
+      </header>
+
+      <!-- Facts -->
+      <dl class="facts reveal">
+        <div><dt>Role</dt><dd>Designer</dd></div>
+        <div><dt>Scope</dt><dd>Poster Design</dd></div>
+        <div><dt>Tools</dt><dd>Illustrator, Photoshop</dd></div>
+        <div><dt>Year</dt><dd>March 2026</dd></div>
+      </dl>
+
+      <!-- Brief & idea -->
+      <section class="block reveal">
+        <h3 class="eyebrow script">Brief &amp; idea</h3>
+        <p class="body">Make the promotional collateral for an original play.<br>The idea: nothing is what it seems, so clues sit in plain sight for the audience to find.</p>
+      </section>
+
+      <!-- Process -->
+      <section class="block">
+        <h3 class="eyebrow script reveal">Process</h3>
+        <ul class="process">
+          <li class="reveal tilt-a"><img src="assets/p1-process-2.webp" alt="Building the cube in Illustrator" loading="lazy"></li>
+          <li class="reveal tilt-b"><img src="assets/p1-process-3.webp" alt="Mapping the eye onto the cube faces" loading="lazy"></li>
+          <li class="reveal tilt-c"><img src="assets/p1-process-1.webp" alt="Choosing the red colour theme" loading="lazy"></li>
+          <li class="reveal tilt-b"><img src="assets/p1-process-4.webp" alt="Tracing the hand holding a chess piece" loading="lazy"></li>
+          <li class="reveal tilt-a"><img src="assets/p1-process-5.webp" alt="The checkerboard and the poster details" loading="lazy"></li>
+        </ul>
+      </section>
+
+      <!-- Colour n type -->
+      <section class="block">
+        <h3 class="eyebrow script reveal">Colour n type</h3>
+        <div class="colourtype reveal">
+          <div class="swatches" role="list">
+            <div class="sw sw--black" role="listitem"><span class="pct">60%</span><span class="hex">#000000</span></div>
+            <div class="sw sw--grey" role="listitem"><span class="pct">30%</span><span class="hex">#9b9b9b</span></div>
+            <div class="sw sw--red" role="listitem"><span class="pct">10%</span><span class="hex">#97131b</span></div>
+          </div>
+          <div class="specimen">
+            <span class="aa aa--bebas">AA</span>
+            <div><h4 class="fontname fontname--bebas">Bebas Neue</h4><p class="glyphs glyphs--bebas">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>1234567890</p></div>
+          </div>
+          <div class="specimen">
+            <span class="aa aa--courier">Aa</span>
+            <div><h4 class="fontname fontname--courier">Courier Prime</h4><p class="glyphs glyphs--courier">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>1234567890</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Showcase -->
+      <figure class="showcase reveal">
+        <img src="assets/p1-posters.webp" alt="The three Eyes Don't Lie posters in a subway station" loading="lazy">
+      </figure>
+      <figure class="showcase showcase--tilt reveal">
+        <img class="sway sway--slow" src="assets/p1-book-ticket.webp" alt="The Eyes Don't Lie ticket and playbook on a red background" loading="lazy">
+      </figure>
+
+      <!-- Next -->
+      <footer class="next reveal">
+        <p class="eyebrow script">Next</p>
+        <a class="next__name" href="#project-2">Project 2 · Matcha &amp; Co →</a>
+        <a class="back wobble" href="#contents">Back to contents</a>
+      </footer>
+
+    </div>
+  </section>
+
+  <!-- ============ 5. PROJECT 2 ============ -->
+  <section class="project project--2" id="project-2">
+    <div class="project__wrap">
+
+      <header class="cover reveal">
+        <div class="cover__text">
+          <p class="eyebrow script">Project 2</p>
+          <h2 class="title">Brand Design</h2>
+          <p class="category">Brand Identity</p>
+          <h3 class="name">MATCHA AND CO</h3>
+          <p class="brief">Building a playful visual identity for a matcha-inspired brand.</p>
+        </div>
+        <img class="cover__art sway sway--slow" src="assets/p2-hero.webp" alt="A wooden tray with a matcha bowl, tin, whisk and iced matcha latte" width="623" height="407">
+      </header>
+
+      <dl class="facts reveal">
+        <div><dt>Role</dt><dd>Designer</dd></div>
+        <div><dt>Scope</dt><dd>Logo System</dd></div>
+        <div><dt>Tools</dt><dd>Illustrator, sketchbook</dd></div>
+        <div><dt>Year</dt><dd>Jan 2026</dd></div>
+      </dl>
+
+      <section class="block reveal">
+        <h3 class="eyebrow script">Brief &amp; idea</h3>
+        <p class="body">I developed a visual identity for Matcha &amp; Co., a matcha-focused brand with a playful personality. I wanted the identity to feel approachable and memorable, using expressive lettering, a character mascot and illustrations inspired by the process of making matcha.</p>
+      </section>
+
+      <section class="band band--cream reveal">
+        <div class="band__text">
+          <h3 class="eyebrow script">About the brand</h3>
+          <p class="body">Our mission is to bring the calming and nourishing experience of matcha into everyday life through thoughtfully crafted products and a playful brand identity.</p>
+          <p class="body">Matcha &amp; Co aims to create moments of comfort, creativity, and connection by combining traditional matcha culture with a modern, friendly design that makes everyone feel welcome.</p>
+        </div>
+        <img class="band__img tilt-b" src="assets/p2-sign.webp" alt="A round Matcha and Co sign with a cat mascot hanging outside a shop" loading="lazy" width="568" height="499">
+      </section>
+
+      <section class="block">
+        <h3 class="eyebrow script reveal">Colour palette</h3>
+        <ul class="dots reveal">
+          <li class="wobble"><span style="background:#dbd793"></span>#dbd793</li>
+          <li class="wobble"><span style="background:#f7f5e4"></span>#f7f5e4</li>
+          <li class="wobble"><span style="background:#efd0e4"></span>#efd0e4</li>
+          <li class="wobble"><span style="background:#7b7935"></span>#7b7935</li>
+        </ul>
+      </section>
+
+      <section class="block">
+        <h3 class="eyebrow script reveal">Typography</h3>
+        <div class="fontpair reveal">
+          <div class="specimen">
+            <span class="aa aa--modak">Aa</span>
+            <div><h4 class="fontname fontname--modak">Modak</h4><p class="glyphs glyphs--modak">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>1234567890</p></div>
+          </div>
+          <div class="specimen">
+            <span class="aa aa--casey">Aa</span>
+            <div><h4 class="fontname fontname--casey">Casey Bold</h4><p class="glyphs glyphs--casey">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>1234567890</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="logos reveal">
+        <figure class="logos__a"><figcaption class="eyebrow script">Logotype</figcaption><img class="wobble" src="assets/p2-logotype.png" alt="Matcha and Co logotype in bubbly lettering" loading="lazy"></figure>
+        <figure class="logos__b"><figcaption class="eyebrow script">Brandmark</figcaption><img class="wobble" src="assets/p2-brandmark.png" alt="Round Matcha and Co brandmark with a cat holding a whisk" loading="lazy"></figure>
+        <figure class="logos__a"><figcaption class="eyebrow script">Submark</figcaption><img class="wobble" src="assets/p2-submark.png" alt="Matcha and Co stacked submark" loading="lazy"></figure>
+      </section>
+
+      <figure class="showcase reveal">
+        <img src="assets/p2-merch.webp" alt="Matcha and Co boxes, pouch, business cards, takeaway carrier and cups" loading="lazy" width="900" height="608">
+      </figure>
+
+      <footer class="next reveal">
+        <p class="eyebrow script">Next</p>
+        <a class="next__name" href="#project-3">Project 3 · Inside My Feelings Lab →</a>
+        <a class="back wobble" href="#contents">Back to contents</a>
+      </footer>
+    </div>
+  </section>
+
+  <!-- ============ 6. PROJECT 3 ============ -->
+  <section class="project project--3" id="project-3">
+    <div class="project__wrap">
+
+      <header class="cover reveal">
+        <div class="cover__text">
+          <p class="eyebrow script">Project 3</p>
+          <h2 class="title">Illustration</h2>
+          <p class="category">Children's book</p>
+          <h3 class="name">INSIDE MY FEELINGS LAB</h3>
+          <p class="brief">A children's illustrated book that introduces young readers to emotions through friendly storytelling.</p>
+        </div>
+        <img class="cover__art sway" src="assets/p3-hero.webp" alt="Two copies of the Inside My Feelings Lab book stacked together" width="900" height="638">
+      </header>
+
+      <dl class="facts reveal">
+        <div><dt>Role</dt><dd>Designer</dd></div>
+        <div><dt>Pages</dt><dd>Thirteen</dd></div>
+        <div><dt>Tools</dt><dd>Illustrator, InDesign</dd></div>
+        <div><dt>Year</dt><dd>Dec 2025</dd></div>
+      </dl>
+
+      <section class="block reveal">
+        <h3 class="eyebrow script">Brief &amp; idea</h3>
+        <p class="body">The aim was to create an engaging children's book that helps young readers understand why they experience different emotions. Through a friendly guide, the book turns scientific concepts into an approachable adventure, introducing children to the connection between feelings and brain chemicals.</p>
+      </section>
+
+      <section class="band band--grid reveal">
+        <h3 class="eyebrow script">Character design</h3>
+        <img src="assets/p3-character-design.webp" alt="Line sketches of the cloud-bunny guide, the boy and the brain characters" loading="lazy" width="1920" height="440">
+      </section>
+
+      <section class="band band--lilac reveal">
+        <h3 class="eyebrow script">Colour palette and typography</h3>
+        <div class="p3-type">
+          <div class="specimen">
+            <span class="aa aa--baloo">Aa</span>
+            <div><h4 class="fontname fontname--baloo">Baloo</h4><p class="glyphs glyphs--baloo">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>1234567890</p></div>
+          </div>
+          <ul class="stars">
+            <li class="wobble"><img src="assets/p3-star-blue.png" alt="" loading="lazy">#c5d9ff</li>
+            <li class="wobble"><img src="assets/p3-star-yellow.png" alt="" loading="lazy">#fcf6bc</li>
+            <li class="wobble"><img src="assets/p3-star-pink.png" alt="" loading="lazy">#ffaac2</li>
+            <li class="wobble"><img src="assets/p3-star-purple.png" alt="" loading="lazy">#543572</li>
+          </ul>
+        </div>
+        <p class="body">I chose to use a single typeface throughout the book to maintain consistency and avoid overwhelming or confusing my target audience of 5–8-year-olds. Keeping the typography uniform makes the content easier to follow and allows children to focus on the story and illustrations.</p>
+        <p class="body">The colour palette consists of soft pastel pinks, blues and yellows, chosen to blend gently into the backgrounds rather than overpower the illustrations. I wanted the colours to feel warm and inviting while creating a sense of calmness. Since children are naturally drawn to colour, I wanted to use it thoughtfully, avoiding harsh or overly intense shades that could make the visual experience feel overwhelming.</p>
+      </section>
+
+      <section class="band band--blue">
+        <h3 class="eyebrow script reveal">Outcome</h3>
+        <div class="outcome">
+          <img class="o-book sway" src="assets/p3-book-stack.webp" alt="Book stack" loading="lazy">
+          <img class="o-book sway sway--late" src="assets/p3-book-open.webp" alt="Open book showing the dedication page" loading="lazy">
+          <img class="o-spread reveal tilt-a" src="assets/p3-spread-how.webp" alt="Spread: How are you feeling today?" loading="lazy">
+          <img class="o-spread reveal tilt-b" src="assets/p3-spread-happy.webp" alt="Spread: happy chemicals and dopamine" loading="lazy">
+          <img class="o-spread reveal tilt-c" src="assets/p3-spread-angry.webp" alt="Spread: anger and adrenaline" loading="lazy">
+          <img class="o-spread reveal tilt-a" src="assets/p3-spread-sad.webp" alt="Spread: feeling sad and butterflies in the tummy" loading="lazy">
+          <img class="o-spread reveal tilt-b" src="assets/p3-spread-calm.webp" alt="Spread: calming down with deep breaths" loading="lazy">
+        </div>
+      </section>
+
+      <footer class="next reveal">
+        <p class="eyebrow script">Next</p>
+        <a class="next__name" href="#project-4">Project 4 · Greatest Show on Type →</a>
+        <a class="back wobble" href="#contents">Back to contents</a>
+      </footer>
+    </div>
+  </section>
+
+  <!-- ============ 7. PROJECT 4 ============ -->
+  <section class="project project--4" id="project-4">
+    <div class="project__wrap">
+
+      <header class="cover reveal">
+        <div class="cover__text">
+          <p class="eyebrow script">Project 4</p>
+          <h2 class="title">Typography</h2>
+          <p class="category">Type Design</p>
+          <h3 class="name">GREATEST SHOW ON TYPE</h3>
+          <p class="brief">A hand-drawn typeface, taken from first stroke to finished system.</p>
+        </div>
+        <img class="cover__art sway sway--slow" src="assets/p4-cover.png" alt="Ten circus-themed cards: Acts 1 to 4 and their performances" width="1000" height="549">
+      </header>
+
+      <dl class="facts reveal">
+        <div><dt>Role</dt><dd>Designer</dd></div>
+        <div><dt>Scope</dt><dd>16-card system</dd></div>
+        <div><dt>Tools</dt><dd>Fountain pen, Illustrator</dd></div>
+        <div><dt>Year</dt><dd>Dec 2026</dd></div>
+      </dl>
+
+      <section class="block reveal">
+        <h3 class="eyebrow script">Brief &amp; idea</h3>
+        <!-- DRAFT: the brief text in your SVG was copied from Project 3. Replace this with your own. -->
+        <p class="body">Design a typeface by hand and build it into a working system. The idea: a travelling circus where the letters perform. Sixteen cards in four acts take the reader from the first pen stroke to the finished alphabet.</p>
+      </section>
+
+      <section class="band band--tent reveal">
+        <h3 class="eyebrow script">Process</h3>
+        <p class="body">I practiced calligraphy across 52 pages, one letter per page, with a fountain pen and a chisel pen.</p>
+        <ul class="notes6">
+          <li class="tilt-a"><img src="assets/p4-process-1.webp" alt="Practice page of the letter A" loading="lazy"></li>
+          <li class="tilt-b"><img src="assets/p4-process-2.webp" alt="Practice page of the letter C" loading="lazy"></li>
+          <li class="tilt-c"><img src="assets/p4-process-3.webp" alt="Practice page of the letter F" loading="lazy"></li>
+          <li class="tilt-b"><img src="assets/p4-process-6.webp" alt="Practice page of the letter e" loading="lazy"></li>
+          <li class="tilt-a"><img src="assets/p4-process-4.webp" alt="Practice page of the letter d" loading="lazy"></li>
+          <li class="tilt-c"><img src="assets/p4-process-5.webp" alt="Practice page of the letter k" loading="lazy"></li>
+        </ul>
+        <div class="steps">
+          <ol class="steps__list">
+            <li>I traced the outer body.</li>
+            <li>I traced the skeleton on tracing paper.</li>
+            <li>I distorted five capitals and five lowercase letters.</li>
+          </ol>
+          <img class="tilt-a" src="assets/p4-step-1.webp" alt="Chisel-pen capitals" loading="lazy">
+          <img class="tilt-b" src="assets/p4-step-2.webp" alt="Tracing paper skeletons of R and K" loading="lazy">
+          <img class="tilt-c" src="assets/p4-step-3.webp" alt="Distorted capitals P and N" loading="lazy">
+        </div>
+        <div class="finaltype">
+          <div>
+            <h3 class="eyebrow script">Final type</h3>
+            <p class="body">I made the letterforms sharper and more pointed, which gave the typeface a vintage, almost tarot-card-like feel.</p>
+          </div>
+          <img class="wobble" src="assets/p4-finaltype.webp" alt="The Greatest Show typeface: Aa and the full alphabet" loading="lazy">
+        </div>
+      </section>
+
+      <section class="band band--gold reveal">
+        <h3 class="eyebrow script">Moodboard and colour palette</h3>
+        <div class="mood">
+          <img src="assets/p4-moodboard.png" alt="Moodboard of vintage circus posters and tickets" loading="lazy" width="1200" height="458">
+          <ul class="chips">
+            <li class="wobble" style="background:#d9a32e">#D9A32E</li>
+            <li class="wobble" style="background:#1f6e78;color:#f1e3c3">#1F6E78</li>
+            <li class="wobble" style="background:#d33716;color:#f1e3c3">#D33716</li>
+            <li class="wobble" style="background:#1b1a1f;color:#f1e3c3">#1B1A1F</li>
+            <li class="wobble" style="background:#f1e3c3">#F1E3C3</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="band band--teal">
+        <h3 class="eyebrow script reveal">Outcome</h3>
+        <div class="sides reveal">
+          <figure><img src="assets/p4-front.webp" alt="Front of the 16-card system: four acts and twelve performance cards" loading="lazy"><figcaption class="eyebrow script">Front</figcaption></figure>
+          <figure><img src="assets/p4-back.webp" alt="Back of the cards: the letters P, A, K and F forming one large artwork" loading="lazy"><figcaption class="eyebrow script">Back</figcaption></figure>
+        </div>
+        <h3 class="eyebrow script reveal">Variations</h3>
+        <div class="vars">
+          <img class="reveal tilt-a" src="assets/p4-var1.webp" alt="Back artwork variation 1" loading="lazy">
+          <img class="reveal tilt-b" src="assets/p4-var2.webp" alt="Back artwork variation 2" loading="lazy">
+          <img class="reveal tilt-c" src="assets/p4-var3.webp" alt="Back artwork variation 3" loading="lazy">
+        </div>
+      </section>
+
+      <footer class="next reveal">
+        <p class="eyebrow script">Next</p>
+        <a class="next__name" href="#contact">Say hello →</a>
+        <a class="back wobble" href="#contents">Back to contents</a>
+      </footer>
+    </div>
+  </section>
+
+  <!-- ============ 8. CONTACT ============ -->
+  <section class="contact gingham" id="contact">
+    <div class="lace lace--top lace--pink" aria-hidden="true"></div>
+    <div class="contact__grid">
+      <div class="contact__left">
+        <h2 class="script script--xl reveal">Contact me</h2>
+        <p class="contact__lede reveal">Have a project in mind?<br>I'd love to hear from you.</p>
+        <img class="contact__phone sway reveal" src="assets/contact-phone.png" alt="A pink rotary telephone ringing" loading="lazy" width="795" height="585">
+      </div>
+      <div class="contact__right">
+        <h2 class="script script--lg reveal">lets connect</h2>
+        <ul class="links">
+          <li class="reveal"><a class="linkcard wobble" href="https://pin.it/6YBWiNcHM" target="_blank" rel="noopener"><img src="assets/icon-pin.png" alt="" width="60" height="60"><span><strong>Pinterest</strong><small>https://pin.it/6YBWiNcHM</small></span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li class="reveal"><a class="linkcard wobble" href="https://www.instagram.com/_m._ayes" target="_blank" rel="noopener"><img src="assets/icon-ins.png" alt="" width="60" height="60"><span><strong>Instagram</strong><small>instagram.com/_m._ayes</small></span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <!-- TODO: your design repeated the Pinterest link on the LinkedIn card. Paste your real LinkedIn URL in href below. -->
+          <li class="reveal"><a class="linkcard wobble" href="https://www.linkedin.com/" target="_blank" rel="noopener"><img src="assets/icon-lin.png" alt="" width="60" height="60"><span><strong>LinkedIn</strong><small>linkedin.com</small></span><span class="arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="lace lace--bottom lace--pink" aria-hidden="true"></div>
+  </section>
+
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
